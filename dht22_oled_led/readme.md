@@ -4,6 +4,11 @@ DHT22로 온도와 습도를 측정해서 1.3인치 I2C OLED에 **한글 라벨*
 
 ![board](https://img.shields.io/badge/board-Arduino%20Leonardo-00979D) ![sensor](https://img.shields.io/badge/sensor-DHT22-blue) ![display](https://img.shields.io/badge/display-SH1106%20128x64-lightgrey)
 
+
+<p align="center">
+  <img width="49%" alt="동작 영상" src="https://github.com/user-attachments/assets/886b4cdf-bda1-4bd7-80f6-a24e5bc9b7ce" /><img width="49%" alt="배선 사진" src="https://github.com/user-attachments/assets/87a5f7d5-c1e8-4023-b5a1-e33317d78d0d" />
+</p>
+
 ---
 
 ## 1. 폴더 구조
@@ -134,7 +139,6 @@ Arduino IDE의 **라이브러리 매니저**(`Ctrl+Shift+I`)에서 설치한다.
 
 - `delay()` 대신 **`millis()` 기반 논블로킹 구조**를 쓴다. 그래서 센서 측정 간격(2초)과 LED 전환 간격(0.5초)이 서로 방해하지 않는다.
 - OLED의 "온도", "습도" 글자는 **16×16 한글 비트맵**(XBM)으로 넣었다. U8g2의 한글 폰트는 레오나르도의 플래시(32KB)에 들어가기엔 너무 크기 때문이다.
-- U8g2는 **페이지 버퍼 모드**(`_1_`)를 써서 RAM 사용을 줄였다.
 
 ### OLED 화면
 
