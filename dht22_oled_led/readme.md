@@ -6,7 +6,9 @@ DHT22로 온도와 습도를 측정해서 1.3인치 I2C OLED에 **한글 라벨*
 
 
 <p align="center">
-  <img width="49%" alt="동작 영상" src="https://github.com/user-attachments/assets/886b4cdf-bda1-4bd7-80f6-a24e5bc9b7ce" /><img width="49%" alt="배선 사진" src="https://github.com/user-attachments/assets/87a5f7d5-c1e8-4023-b5a1-e33317d78d0d" />
+  <img width="49%" alt="KakaoTalk_20261129_172651927" src="https://github.com/user-attachments/assets/e410e95d-a49b-4799-8b11-74a0ecc1a790" />
+<img width="49%" alt="KakaoTalk_20261129_172657473" src="https://github.com/user-attachments/assets/12f7fd0b-4cab-4026-893b-fac4a1197a7e" />
+
 </p>
 
 ---
