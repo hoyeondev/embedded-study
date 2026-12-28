@@ -2,6 +2,11 @@
 
 Sharp GP2Y1010AU0F 센서로 먼지 농도(µg/m³)를 측정해서 1602 I2C LCD에 **농도, 센서 전압, 등급**을 표시한다. 같은 측정값을 시리얼 모니터로도 출력한다.
 
+<p align="center">
+<img width="50%" alt="KakaoTalk_20261228_134431203" src="https://github.com/user-attachments/assets/d96ca18d-f865-4633-bc35-a39c54ac4673" />
+</p>
+
+
 ![board](https://img.shields.io/badge/board-Arduino%20Leonardo-00979D) ![sensor](https://img.shields.io/badge/sensor-GP2Y1010AU0F-blue) ![display](https://img.shields.io/badge/display-LCD%201602%20I2C-lightgrey)
 
 ---
